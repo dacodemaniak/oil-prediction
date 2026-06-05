@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TensorFlow.js - Auto MPG</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <h1>Prédiction de consommation véhicule</h1>
+        <p>Modèle TensorFlow.js entraîné localement sur un dataset Auto MPG simplifié.</p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Entraînement</h2>
+          <canvas id="lossChart" width="720" height="320"></canvas>
+          <button id="trainButton" type="button">Lancer l’entraînement</button>
+          <p id="trainingStatus" class="status">Prêt.</p>
+        </article>
+
+        <article class="card">
+          <h2>Tester un véhicule</h2>
+          <form id="testForm" class="form-grid">
+            <label>Cylindres<input name="cylinders" type="number" step="1" value="4" required></label>
+            <label>Displacement<input name="displacement" type="number" step="0.1" value="120" required></label>
+            <label>Horsepower<input name="horsepower" type="number" step="0.1" value="90" required></label>
+            <label>Weight<input name="weight" type="number" step="1" value="2400" required></label>
+            <label>Acceleration<input name="acceleration" type="number" step="0.1" value="15" required></label>
+            <label>Year<input name="year" type="number" step="1" value="76" required></label>
+            <label>Origin<input name="origin" type="number" step="1" value="1" required></label>
+            <button type="submit">Prédire</button>
+          </form>
+          <div id="result" class="result">La prédiction s’affichera ici.</div>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
